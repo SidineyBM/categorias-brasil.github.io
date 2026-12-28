@@ -4,14 +4,14 @@ categories:
 - "Área: Fundamentos da Teoria Quântica"
 - "Área: Teoria das Categorias Aplicada"
 - "Local: Paraná"
-title: Sidiney Bruno Montanhano
+title: Sidiney B. Montanhano
 ---
 
 ![](foto-sidiney-montanhano.jpg){fig-alt="Foto de Sidiney Bruno Montanhano" width="400"}
 
-## Instituição
+### Pesquisa
 
-Quantum Industrial Innovation (QuIIN), SENAI CIMATEC
+Minha pesquisa investiga os fundamentos matemáticos da contextualidade quântica por meio de métodos categoriais. Exploro diferentes abordagens, incluindo teoria de feixes e pré-feixes, teoria de fibrados e métodos diagramáticos. Também me interesso por estruturas categoriais aplicadas à teoria quântica, especialmente por meio de teorias de processos generalizadas (GPTs) e suas representações diagramáticas.
 
 ## Link para o site pessoal
 
